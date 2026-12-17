@@ -1,11 +1,5 @@
 {
-  "search_engines": [
-    {
-      "name": "DuckDuckGo Onion",
-      "url": "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion",
-      "last_verified": "2024-06-15"
-    }
-  ],
+  
   "email": [
     {
       "name": "Proton Mail",
@@ -17,6 +11,13 @@
     {
       "name": "Z Library",
       "url": "https://bookszlibb74ugqojhzhg2a63w5i2atv5bqarulgczawnbmsb6s6qead.onion",
+      "last_verified": "2024-06-15"
+    }
+  ],
+  "search_engines": [
+    {
+      "name": "DuckDuckGo Onion",
+      "url": "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion",
       "last_verified": "2024-06-15"
     }
   ]
