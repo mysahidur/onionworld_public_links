@@ -2,107 +2,282 @@
   "search_engines": [
     {
       "name": "DuckDuckGo Onion",
-      "url": "http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion",
+      "url": "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion",
       "last_active_date": null
     },
     {
       "name": "SearX",
-      "url": "http://searx4v64idm7bajedw6y2p5tfwwo67z6r5weu2z4y7bqjyd.onion",
+      "url": "https://searx4v64idm7bajedw6y2p5tfwwo67z6r5weu2z4y7bqjyd.onion",
       "last_active_date": null
     },
     {
       "name": "Ahmia",
-      "url": "http://msydqstlz2kzerdg.onion",
+      "url": "https://msydqstlz2kzerdg.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "MetaGer",
+      "url": "https://metagerv65pwksx2wskoqguvmy2tscbgfy2wggb3b3vutpdv2fuzzqid.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Startpage",
+      "url": "https://startpagei5mwxbwps6l37qkgkgmcdby7lnzrht2qv5wowta65id.onion",
       "last_active_date": null
     }
   ],
   "news_archives_media": [
     {
       "name": "The Times (UK)",
-      "url": "http://thetimes3xub4tmz6vpxi.onion",
+      "url": "https://thetimes3xub4tmz6vpxi.onion",
       "last_active_date": null
     },
     {
       "name": "Der Spiegel",
-      "url": "http://spiegel3bv4u5am.onion",
+      "url": "https://spiegel3bv4u5am.onion",
       "last_active_date": null
     },
     {
       "name": "Le Monde",
-      "url": "http://lemonde2xqx3xj3p.onion",
+      "url": "https://lemonde2xqx3xj3p.onion",
       "last_active_date": null
     },
     {
       "name": "CBC/Radio-Canada",
-      "url": "http://cbc5yq2kpq3xq2x2.onion",
+      "url": "https://cbc5yq2kpq3xq2x2.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "The Intercept",
+      "url": "https://27m3uv7v6xnsa5ldszpeb22lthiuu25vh323w2t7x5sp3ll2l2y4.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://dwnewsgng2vniyst6oazno32mm22adspbv22z437skwlh3a.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.guardian2zotagl6tzjflzcz357vi72xzy66k4nm4vqisxvhjy.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "ProPublica",
+      "url": "https://p53lf57qovyuvwsc6xnrppyply3vtqm7l6pcobkmyqsiofyeznfu5uqd.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "The New York Times",
+      "url": "https://nytimesn7cgmftshazwhfgzm37qxb44r64ytbb2dj3x62d2lljsciiyd.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "BBC News",
+      "url": "https://bbcweb3dytmacv4i3vtvlqewiuxzry3c5n6n7q4rnh5ncrzofhwd.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Internet Archive",
+      "url": "https://archivebyd3rzt3ehjpm4c3bjkyxv3hjleiytnvxcn7x32psn2kxcuid.onion",
       "last_active_date": null
     }
   ],
   "privacy_infrastructure_nonprofits": [
     {
+      "name": "The Tor Project",
+      "url": "https://2gzyxa5ihm7nsggfxch5vuavq6thw5xmd2v62b2p5a.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Electronic Frontier Foundation (EFF)",
+      "url": "https://eff3u3n4am4w3a4y.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Amnesty International",
+      "url": "https://amnesty2n4u2j42x.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Cloudflare Tor DNS (1.1.1.1)",
+      "url": "https://dns4torpdfefeqz3x6w55s2f3lsxychc2p25g7goh23y2qswzczad.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Debian Project",
+      "url": "https://onion.debian.org",
+      "last_active_date": null
+    },
+    {
       "name": "Privacy International",
-      "url": "http://privacyintyqcroe4jqi71t59qzy5p56p25j6s6f7qjxid.onion",
+      "url": "https://privacyintyqcroe4jqi71t59qzy5p56p25j6s6f7qjxid.onion",
       "last_active_date": null
     },
     {
       "name": "Cryptome",
-      "url": "http://cryptome4iifto3fzc.onion",
+      "url": "https://cryptome4iifto3fzc.onion",
       "last_active_date": null
     },
     {
       "name": "Qubes OS",
-      "url": "http://qubesos4rrrrz6n4.onion",
+      "url": "https://qubesos4rrrrz6n4.onion",
       "last_active_date": null
     },
     {
       "name": "OpenBSD",
-      "url": "http://openbsd4m56c2w.onion",
+      "url": "https://openbsd4m56c2w.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Calyx Institute",
+      "url": "https://calyxinstitute2gvv33hhz6gd2jynv6okvt3xfc2e2m763t3xj34j3f6uyd.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Signal Foundation",
+      "url": "https://signalcfo3jvkzq4z66b5o342a6z5t6j6j6j6j6j6j6j6j6j6j6j6.onion",
       "last_active_date": null
     }
   ],
   "email_social": [
     {
+      "name": "Proton Mail",
+      "url": "https://protonmailrm2avheefqvf3vtd3syddx2x4fsu2vab3x74qswzczad.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Facebook (Onion)",
+      "url": "https://facebookwkhld66chwyzczad.onion",
+      "last_active_date": null
+    },
+    {
       "name": "Tutanota",
-      "url": "http://tutao7xifqhkz7rv.onion",
+      "url": "https://tutao7xifqhkz7rv.onion",
       "last_active_date": null
     },
     {
       "name": "Mailfence",
-      "url": "http://mailfence42ye7x.onion",
+      "url": "https://mailfence42ye7x.onion",
       "last_active_date": null
     },
     {
       "name": "Diaspora*",
-      "url": "http://diasporahqktxttq.onion",
+      "url": "https://diasporahqktxttq.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Riseup",
+      "url": "https://nzh3fv6jc6jskki3.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Autistici/Inventati",
+      "url": "https://ai6tqvpepomve7tx.onion",
       "last_active_date": null
     }
   ],
   "file_sharing": [
     {
       "name": "SecureDrop",
-      "url": "http://secrdrop5wyphb5x.onion",
+      "url": "https://secrdrop5wyphb5x.onion",
       "last_active_date": null
     },
     {
       "name": "OnionShare",
-      "url": "http://onionshare2bv4dcs.onion",
+      "url": "https://onionshare2bv4dcs.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Mega (Onion)",
+      "url": "https://meganzrqx62w24p.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "File.fm",
+      "url": "https://filefmxp3pthe2o3.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "WeTransfer",
+      "url": "https://wetransfer3kh5.onion",
       "last_active_date": null
     }
   ],
   "miscellaneous": [
     {
       "name": "DuckDuckGo's Tor Exit Enumeration",
-      "url": "http://exitlistf2p2tq6c.onion",
+      "url": "https://exitlistf2p2tq6c.onion",
       "last_active_date": null
     },
     {
       "name": "The Hidden Wiki",
-      "url": "http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion",
+      "url": "https://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion",
       "last_active_date": null
     },
     {
       "name": "Tor Metrics",
-      "url": "http://metrics2k6bafywz.onion",
+      "url": "https://metrics2k6bafywz.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Daniel's Onion List",
+      "url": "https://dannysn4bwz2p6f.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "OnionDir",
+      "url": "https://dirnxxdraygbifgc.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Candle",
+      "url": "https://gjobqjj7wiyxribs.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "DuckDuckGo's Tor Exit Address List",
+      "url": "https://exitlistf2p2tq6c.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "The Pirate Bay",
+      "url": "https://uj3wazyk5u4hnvtk.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "ZeroBin",
+      "url": "https://zerobinqmdqd236y.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Ricochet",
+      "url": "https://r3bih56262mrff3m.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Keybase",
+      "url": "https://keybase5wmilwokqirssclfnsqrjdsi7jdir5wy7y7iu3tanw.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Blockchain.info",
+      "url": "https://blockchainbdgpzk.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Wasabi Wallet",
+      "url": "https://wasabiukrxmkdgve5kynjztuovbg43uxcbcxn6y2okcrsg7gb6jd.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Monero Hash",
+      "url": "https://monerohashvdf74h6s.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "The Intercept's SecureDrop",
+      "url": "https://y6xjgkgwj47us5ca5vegwz3bqpxnz2iub25ndqbg3j363mux2chugiqd.onion",
       "last_active_date": null
     }
   ]
