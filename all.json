@@ -1,0 +1,85 @@
+{
+  "search": [
+    {
+      "name": "MetaGer",
+      "url": "https://metagerv65pwksx2wskoqguvmy2tscbgfy2wggb3b3vutpdv2fuzzqid.onion",
+      "last_active_date": null
+    }
+  ],
+  "news_archives_media": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archivebyd3rzt3ehjpm4c3bjkyxv3hjleiytnvxcn7x32psn2kxcuid.onion/",
+      "last_active_date": null
+    },
+    {
+      "name": "BBC News",
+      "url": "https://bbcweb3dytmacv4i3vtvlqewiuxzry3c5n6n7q4rnh5ncrzofhwd.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "The New York Times",
+      "url": "https://nytimesn7cgmftshazwhfgzm37qxb44r64ytbb2dj3x62d2lljsciiyd.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "ProPublica",
+      "url": "https://p53lf57qovyuvwsc6xnrppyply3vtqm7l6pcobkmyqsiofyeznfu5uqd.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.guardian2zotagl6tzjflzcz357vi72xzy66k4nm4vqisxvhjy.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "The Intercept",
+      "url": "https://27m3uv7v6xnsa5ldszpeb22lthiuu25vh323w2t7x5sp3ll2l2y4.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://dwnewsgng2vniyst6oazno32mm22adspbv22z437skwlh3a.onion",
+      "last_active_date": null
+    }
+  ],
+  "privacy_infrastructure_nonprofits": [
+    {
+      "name": "The Tor Project",
+      "url": "https://2gzyxa5ihm7nsggfxch5vuavq6thw5xmd2v62b2p5a.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Electronic Frontier Foundation (EFF)",
+      "url": "https://eff3u3n4am4w3a4y.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Amnesty International",
+      "url": "https://amnesty2n4u2j42x.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Cloudflare Tor DNS (1.1.1.1)",
+      "url": "https://dns4torpdfefeqz3x6w55s2f3lsxychc2p25g7goh23y2qswzczad.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Debian Project",
+      "url": "https://onion.debian.org",
+      "last_active_date": null
+    }
+  ],
+  "email_social": [
+    {
+      "name": "Proton Mail",
+      "url": "https://protonmailrm2avheefqvf3vtd3syddx2x4fsu2vab3x74qswzczad.onion",
+      "last_active_date": null
+    },
+    {
+      "name": "Facebook (Onion)",
+      "url": "https://facebookwkhld66chwyzczad.onion",
+      "last_active_date": null
+    }
+  ]
+}
